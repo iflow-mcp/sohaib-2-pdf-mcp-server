@@ -586,5 +586,9 @@ def count_pdfs_in_directory(directory_path: str = None) -> dict:
         "total_size_mb": round(sum(f["size_mb"] for f in file_info), 2)
     }
 
-if __name__ == "__main__":
+def main():
+    """Main entry point for the MCP server"""
     mcp.run()
+
+if __name__ == "__main__":
+    main()
